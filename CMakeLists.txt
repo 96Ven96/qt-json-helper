@@ -20,7 +20,9 @@ find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Core)
 # Usage:
 #   target_link_libraries(MyTarget PRIVATE JsonHelper::JsonHelper)
 # ──────────────────────────────────────────────────────────────────────────────
-add_library(JsonHelper INTERFACE)
+add_library(JsonHelper INTERFACE
+    json_helper.h
+)
 add_library(JsonHelper::JsonHelper ALIAS JsonHelper)
 
 target_compile_features(JsonHelper INTERFACE cxx_std_20)
